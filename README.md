@@ -1,87 +1,74 @@
 # Abdullah Al Sakib
 
-Aspiring Full-Stack Developer from Dhaka, Bangladesh
+**Aspiring Full-Stack Developer | Student | Tech Enthusiast**
 
-<p align="center">
-  <img src="typing.gif" alt="What I Do Web Development, Learning, Problem Solving, AI and Automations" width="600" height="81">
-</p>
-
-<br>
+Dhaka, Bangladesh
 
 ---
 
-## About Me
+### About Me
 
-<img align="right" src="about-working.gif" width="220" height="220" alt="Animated illustration of a developer typing on a laptop">
+I'm a developer who enjoys building projects, exploring new technologies, and learning through practical experience.
 
-I write code and learn in public. This profile is where my learning turns into real projects — small tools, websites, and experiments I actually built.
+- Currently improving my JavaScript and backend development skills.
+- Interested in building useful, secure, and user-friendly applications.
+- Focused on continuous learning and hands-on development.
 
-Right now I'm going deeper into JavaScript and backend development, one project at a time.
+### Tech Stack
 
-<br clear="right">
+**Currently Working With**
 
-<br>
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 
----
+**Currently Learning**
 
-## What I Use
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
 
-<p>
-  <img src="icons/html5.svg" height="40" alt="HTML5">&nbsp;&nbsp;
-  <img src="icons/css3.svg" height="40" alt="CSS3">&nbsp;&nbsp;
-  <img src="icons/javascript.svg" height="40" alt="JavaScript">&nbsp;&nbsp;
-  <img src="icons/bootstrap.svg" height="40" alt="Bootstrap">&nbsp;&nbsp;
-  <img src="icons/tailwindcss.svg" height="40" alt="Tailwind CSS">&nbsp;&nbsp;
-  <img src="icons/git.svg" height="40" alt="Git">&nbsp;&nbsp;
-  <img src="icons/github.svg" height="40" alt="GitHub">
-</p>
+### Featured Projects
 
-**Working with:** HTML · CSS · JavaScript · Bootstrap · Tailwind CSS · Git · GitHub
+**[KeyVEX](https://github.com/abdullahsakiib/keyVEX)**
 
-<br>
+An offline-first password manager focused on privacy and security.
 
-<p>
-  <img src="icons/php.svg" height="40" alt="PHP">&nbsp;&nbsp;
-  <img src="icons/laravel.svg" height="40" alt="Laravel">
-</p>
+- PIN-locked vault
+- AES-256 encryption
+- Offline access
 
-**Learning:** PHP · Laravel
+**Personal Portfolio**
 
-<br>
-
----
-
-## Projects
-
-**KeyVEX** — offline-first password manager. PIN-locked vault, AES-256 encryption, works fully offline.
-
-[Live](https://keyvex.netlify.app/) · [Code](https://github.com/abdullahsakiib/keyVEX)
-
-<br>
-
-**Portfolio** — my personal portfolio website.
+A personal website showcasing my work, skills, and development journey.
 
 [Live](https://withsakib.github.io/) · [Code](https://github.com/abdullahsakiib/portfolio)
 
-<br>
-
----
-
-## GitHub Stats
+### GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=abdullahsakiib&show_icons=true&bg_color=0D1117&title_color=E6EDF3&text_color=E6EDF3&icon_color=E6EDF3&border_color=30363D" height="170" alt="Abdullah Al Sakib's GitHub stats">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdullahsakiib&layout=compact&bg_color=0D1117&title_color=E6EDF3&text_color=E6EDF3&border_color=30363D" height="170" alt="Most used languages">
+  <img src="https://github-readme-stats.vercel.app/api?username=abdullahsakiib&show_icons=true&theme=transparent&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdullahsakiib&layout=compact&theme=transparent&hide_border=true" height="165" />
 </p>
 
-<br>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=abdullahsakiib&theme=transparent&hide_border=true" />
+</p>
+
+### Connect With Me
+
+- **Portfolio:** [Visit Website](https://withsakib.github.io/)
+- **GitHub:** [@abdullahsakiib](https://github.com/abdullahsakiib)
+- **Instagram:** [@abdullahsakiib1](https://www.instagram.com/abdullahsakiib1)
+- **Instagram:** [@sakib4suree](https://www.instagram.com/sakib4suree)
+- **Facebook:** [Abdullah Al Sakib](https://www.facebook.com/sakib4suree)
+- **Email:** [Contact Me](mailto:abdullahsakiib@gmail.com)
 
 ---
 
-## Connect
-
-[Portfolio](https://withsakib.github.io/) · [GitHub](https://github.com/abdullahsakiib) · [Instagram — abdullahsakiib1](https://www.instagram.com/abdullahsakiib1) · [Instagram — sakib4suree](https://www.instagram.com/sakib4suree) · [Facebook](https://www.facebook.com/sakib4suree) · [Email](mailto:abdullahsakiib@gmail.com)
-
----
-
-<p align="center">Build, Grow, Serve.</p>
+<p align="center">
+  <b>Build. Grow. Serve.</b>
+</p>
